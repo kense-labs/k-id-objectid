@@ -2,6 +2,14 @@
 
 All notable changes to `k-id-objectid` follow [SemVer 2.0.0](https://semver.org/) and the K ecosystem versioning policy.
 
+## [0.3.0] - 2026-12-21
+
+### Added
+- Added `is_valid`, `to_bytes`, `from_timestamp`, `compare`, and `is_zero` public APIs.
+
+### Changed
+- Optimized `read_objectid` with a `HEX_VAL` lookup table and split 12-byte/24-byte paths.
+
 ## [0.2.2] - 2026-12-21
 
 ### Performance & Verification
